@@ -24,7 +24,7 @@ div(k grad T) = 0
 ## Results
 Peak solid temperature and rise above coolant are reported after convergence.
 
-![Temperature field with radiation BC](cryo_cooling_channel.png)
+![cryogenic_cooling_channel](cryogenic_cooling_channel.png)
 
 ## Key Observations
 - Radiation provides a distributed heat load that is balanced by channel cooling.
